@@ -1,0 +1,17 @@
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Checkpoints y modelos pesados locales
+*.pt
+*.pth
+*.ckpt
+wandb/
+.env
